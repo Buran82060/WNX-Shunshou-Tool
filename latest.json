@@ -1,0 +1,17 @@
+{
+  "version": "3.5.0",
+  "notes": "WNX顺手工具 v3.5.0\n\n- 在线更新源正式接入 GitHub：Buran82060/WNX-Shunshou-Tool\n- 修复最近查询玩家「点击后自动跳转」开关在桌面端重启后丢失的问题\n- 优化亚服核心优先加载、最近战绩与两年历史回顾\n- 更新包改为独立一键更新程序，自动检测安装目录并保留用户配置",
+  "published_at": "2026-12-29T20:52:58+08:00",
+  "min_supported": "3.0.0",
+  "downloads": [
+    {
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.5.0.exe",
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/Buran82060/WNX-Shunshou-Tool@main/WNX-Update-v3.5.0.exe",
+        "https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.5.0.exe"
+      ],
+      "size": 13280801,
+      "sha256": "d516eafe8e0903552be4567cee617efb550edb999f71e9e07b777b1670106575"
+    }
+  ]
+}
