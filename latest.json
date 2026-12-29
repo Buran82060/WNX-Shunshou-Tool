@@ -1,17 +1,17 @@
 {
-  "version": "3.5.0",
-  "notes": "WNX顺手工具 v3.5.0\n\n- 在线更新源正式接入 GitHub：Buran82060/WNX-Shunshou-Tool\n- 修复最近查询玩家「点击后自动跳转」开关在桌面端重启后丢失的问题\n- 优化亚服核心优先加载、最近战绩与两年历史回顾\n- 更新包改为独立一键更新程序，自动检测安装目录并保留用户配置",
-  "published_at": "2026-12-29T20:52:58+08:00",
+  "version": "3.6.0",
+  "notes": "WNX顺手工具 v3.6.0\n\n- 在线更新新增多镜像自动测速：ghproxy.net / jsDelivr / GitHub Raw\n- 按实测下载速度优先从最快站点下载，失败自动切换下一名\n- 更新弹窗列出各镜像测速结果并标记「已选最快」\n- 保留内置检查新版本、SHA256 校验与一键静默更新",
+  "published_at": "2026-12-29T21:01:22+08:00",
   "min_supported": "3.0.0",
   "downloads": [
     {
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.5.0.exe",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.6.0.exe",
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/Buran82060/WNX-Shunshou-Tool@main/WNX-Update-v3.5.0.exe",
-        "https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.5.0.exe"
+        "https://cdn.jsdelivr.net/gh/Buran82060/WNX-Shunshou-Tool@main/WNX-Update-v3.6.0.exe",
+        "https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.6.0.exe"
       ],
-      "size": 13280801,
-      "sha256": "d516eafe8e0903552be4567cee617efb550edb999f71e9e07b777b1670106575"
+      "size": 13287550,
+      "sha256": "886e3609d78db80ff5e891c09127ff51a71971633f62aa96e35afdc33d01461d"
     }
   ]
 }
