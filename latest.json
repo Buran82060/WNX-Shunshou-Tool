@@ -1,18 +1,18 @@
 {
-  "version": "3.8.0",
-  "notes": "WNX顺手工具 v3.8.0\n\n- 更新下载中新增「暂停更新 / 继续更新 / 取消更新」\n- 暂停后保留已下载部分，继续时断点续传\n- 取消后自动清理临时文件，可重新开始更新\n- 保留多镜像自动测速与最快站点下载",
-  "published_at": "2026-12-29T21:38:17+08:00",
+  "version": "3.9.0",
+  "notes": "WNX顺手工具 v3.9.0\n\n三条底线\n1. 自动但不偷偷：自动检查只提示不下载不安装，可关闭；有更新说明和大小；下载可暂停/继续/取消。\n2. 自动化前先校验：下载按实测速度选择镜像，失败自动切换；校验文件大小和 SHA256，启动更新前再次校验。\n3. 更新不破坏已有东西：保留 data/config.json、用户偏好和卸载程序；更新程序安装前备份整个旧版本，安装失败自动回滚，成功后才清理备份。",
+  "published_at": "2026-12-29T22:02:23+08:00",
   "min_supported": "3.0.0",
   "downloads": [
     {
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.8.0.exe",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.9.0.exe",
       "mirrors": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.8.0.exe",
-        "https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.8.0.exe",
-        "https://ghproxy.net/https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.8.0.exe"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.9.0.exe",
+        "https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.9.0.exe",
+        "https://ghproxy.net/https://raw.githubusercontent.com/Buran82060/WNX-Shunshou-Tool/main/WNX-Update-v3.9.0.exe"
       ],
-      "size": 13293023,
-      "sha256": "717cf812cda5d197787586aa8ab2993259e98c84003ed50acf8ed1bfc03a0de4"
+      "size": 13292646,
+      "sha256": "ad1e6afba67534edd9a006aad896b07f7fb0d03fdd36e930f03fe0147e06e543"
     }
   ]
 }
